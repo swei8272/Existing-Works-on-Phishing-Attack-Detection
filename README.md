@@ -31,7 +31,7 @@ Ask when an address first became known and how that timing affects coverage.
 
 | Method or focus | Paper or resource | Publication | Links |
 | --- | --- | --- | --- |
-| **CANTINA** | Cantina: a content-based approach to detecting phishing web sites | WWW · 2007 | [Paper](<https://doi.org/10.1145/1242572.1242659>) |
+| **CANTINA** | Cantina: a content-based approach to detecting phishing web sites | The Web Conference (WWW) · 2007 | [Paper](<https://doi.org/10.1145/1242572.1242659>) |
 | **Personal allowlist** | Anti-phishing based on automated individual white-list | Proceedings of the 4th ACM workshop on Digital identity management · 2008 | [Paper](<https://doi.org/10.1145/1456424.1456434>) |
 | **GoldPhish** | GoldPhish: Using Images for Content-Based Phishing Analysis | 2010 Fifth International Conference on Internet Monitoring and Protection · 2010 | [Paper](<https://doi.org/10.1109/icimp.2010.24>) |
 | **PhishNet** | PhishNet: Predictive Blacklisting to Detect Phishing Attacks | 2010 Proceedings IEEE INFOCOM · 2010 | [Paper](<https://doi.org/10.1109/infcom.2010.5462216>) |
@@ -42,7 +42,7 @@ Ask when an address first became known and how that timing affects coverage.
 | **Automated allowlist** | Adopting automated whitelist approach for detecting phishing attacks | Computers &amp; Security · 2021 | [Paper](<https://doi.org/10.1016/j.cose.2021.102328>) |
 | **Online detection** | Intelligent cyber-phishing detection for online | Computers &amp; Security · 2021 | [Paper](<https://doi.org/10.1016/j.cose.2020.102123>) |
 | **PhishIntel** | PhishIntel: Toward Practical Deployment of Reference-based Phishing Detection | 2024 | [Paper](<https://doi.org/10.48550/arxiv.2412.09057>) |
-| **PhishinWebView** | PhishinWebView: Analysis of Anti-Phishing Entities in Mobile Apps with WebView Targeted Phishing | The Web Conference · 2024 | [Paper](<https://doi.org/10.1145/3589334.3645708>) |
+| **PhishinWebView** | PhishinWebView: Analysis of Anti-Phishing Entities in Mobile Apps with WebView Targeted Phishing | The Web Conference (WWW) · 2024 | [Paper](<https://doi.org/10.1145/3589334.3645708>) |
 | **Blocklist measurement** | An Empirical Analysis of Phishing Blacklists | — | [Title search](<https://scholar.google.com/scholar?q=An%20Empirical%20Analysis%20of%20Phishing%20Blacklists>) |
 | **Blocklist extension** | An Enhanced Blacklist Method to Detect Phishing Websites | ResearchGate | [Paper](<https://doi.org/10.1007/978-3-319-72598-7_20>) |
 | **Page classification** | Large-Scale Automatic Classification of Phishing Pages | NDSS | [Paper](<https://www.ndss-symposium.org/ndss2010/large-scale-automatic-classification-phishing-pages/>) |
@@ -117,11 +117,11 @@ Compare the evidence available to each detector, including HTML, page behaviour 
 
 | Method or focus | Paper or resource | Publication | Links |
 | --- | --- | --- | --- |
-| **CANTINA** | Cantina: a content-based approach to detecting phishing web sites | WWW · 2007 | [Paper](<https://doi.org/10.1145/1242572.1242659>) |
+| **CANTINA** | Cantina: a content-based approach to detecting phishing web sites | The Web Conference (WWW) · 2007 | [Paper](<https://doi.org/10.1145/1242572.1242659>) |
 | **Site signatures** | Mitigate web phishing using site signatures | TENCON 2010 - 2010 IEEE Region 10 Conference · 2010 | [Paper](<https://doi.org/10.1109/tencon.2010.5686582>) |
 | **Bayesian fusion** | Textual and Visual Content-Based Anti-Phishing: A Bayesian Approach | IEEE transactions on neural networks / a publication of the IEEE Neural Networks Council · 2011 | [Paper](<https://doi.org/10.1109/tnn.2011.2161999>) |
 | **Associative classification** | A new fast associative classification algorithm for detecting phishing websites | Applied Soft Computing · 2016 | [Paper](<https://doi.org/10.1016/j.asoc.2016.08.005>) |
-| **Classifier evaluation** | Cracking Classifiers for Evasion: A Case Study on the Google's Phishing Pages Filter | Proceedings of the 25th International Conference on World Wide Web · 2016 | [Paper](<https://doi.org/10.1145/2872427.2883060>) |
+| **Classifier evaluation** | Cracking Classifiers for Evasion: A Case Study on the Google's Phishing Pages Filter | The Web Conference (WWW) · 2016 | [Paper](<https://doi.org/10.1145/2872427.2883060>) |
 | **DeltaPhish** | DeltaPhish: Detecting Phishing Webpages in Compromised Websites | Computer Security – ESORICS 2017 · 2017 | [Paper](<https://doi.org/10.1007/978-3-319-66402-6_22>) |
 | **Image and CSS** | Visual Similarity-Based Phishing Detection Scheme Using Image and CSS with Target Website Finder | GLOBECOM 2017 - 2017 IEEE Global Communications Conference · 2017 | [Paper](<https://doi.org/10.1109/glocom.2017.8254506>) |
 | **Offline benchmark** | Building Standard Offline Anti-phishing Dataset for Benchmarking | International Journal of Engineering &amp; Technology · 2018 | [Paper](<https://doi.org/10.14419/ijet.v7i4.31.23333>) |
@@ -174,7 +174,7 @@ Compare the evidence available to each detector, including HTML, page behaviour 
 | **URL and HTML** | Look before you leap: Detecting phishing web pages by exploiting raw URL and HTML characteristics | Expert Systems with Applications · 2024 | [Paper](<https://doi.org/10.1016/j.eswa.2023.121183>) |
 | **PDHF** | PDHF: Effective phishing detection model combining optimal artificial and automatic deep features | Computers &amp; Security · 2024 | [Paper](<https://doi.org/10.1016/j.cose.2023.103561>) |
 | **PhishDecloaker** | PhishDecloaker: Detecting CAPTCHA-cloaked Phishing Websites via Hybrid Vision-based Interactive Models | 2024 | [Paper](<https://www.usenix.org/conference/usenixsecurity24/presentation/teoh>) |
-| **Client-side resources** | Phishing Vs. Legit: Comparative Analysis of Client-Side Resources of Phishing and Target Brand Websites | The Web Conference · 2024 | [Paper](<https://doi.org/10.1145/3589334.3645535>) |
+| **Client-side resources** | Phishing Vs. Legit: Comparative Analysis of Client-Side Resources of Phishing and Target Brand Websites | The Web Conference (WWW) · 2024 | [Paper](<https://doi.org/10.1145/3589334.3645535>) |
 | **SHAP** | A Phishing Website Detection System Based on Hybrid Feature Engineering with SHAP Explainable Artificial Intelligence Technique | Web Information Systems Engineering – WISE 2024 PhD Symposium, Demos and Workshops · 2025 | [Paper](<https://doi.org/10.1007/978-981-96-1483-7_1>) |
 | **Robustness comparison** | From ML to LLM: Evaluating the Robustness of Phishing Web Page Detection Models against Adversarial Attacks | Digital Threats: Research and Practice · 2025 | [Paper](<https://doi.org/10.1145/3737295>) |
 | **PhishAgent** | PhishAgent: A Robust Multimodal Agent for Phishing Webpage Detection | AAAI · 2025 | [Paper](<https://doi.org/10.1609/aaai.v39i27.35003>) |
@@ -197,7 +197,7 @@ Look at what is matched across pages, how the claimed brand is identified and ho
 
 | Method or focus | Paper or resource | Publication | Links |
 | --- | --- | --- | --- |
-| **Visual similarity** | Detection of phishing webpages based on visual similarity | 2005 | [Paper](<https://doi.org/10.1145/1062745.1062868>) |
+| **Visual similarity** | Detection of phishing webpages based on visual similarity | The Web Conference (WWW) · 2005 | [Paper](<https://doi.org/10.1145/1062745.1062868>) |
 | **ViWiD** | ViWiD : Visible Watermarking Based Defense Against Phishing | Digital Watermarking · 2005 | [Paper](<https://doi.org/10.1007/11551492_36>) |
 | **Visual assessment** | An antiphishing strategy based on visual similarity assessment | IEEE Internet Computing · 2006 | [Paper](<https://doi.org/10.1109/mic.2006.23>) |
 | **Earth mover’s distance** | Detecting Phishing Web Pages with Visual Similarity Assessment Based on Earth Mover's Distance (EMD) | IEEE TDSC · 2006 | [Paper](<https://doi.org/10.1109/tdsc.2006.50>) |
@@ -236,7 +236,7 @@ Look at what is matched across pages, how the claimed brand is identified and ho
 | **KnowPhish** | KnowPhish: Large Language Models Meet Multimodal Knowledge Graphs for Enhancing Reference-Based Phishing Detection | USENIX Security · 2024 | [Paper](<https://www.usenix.org/conference/usenixsecurity24/presentation/li-yuexin>) · [Materials](<https://github.com/imethanlee/KnowPhish>) |
 | **PhishLLM** | Less Defined Knowledge and More True Alarms: Reference-based Phishing Detection without a Pre-defined Reference List | USENIX Security · 2024 | [Paper](<https://www.usenix.org/conference/usenixsecurity24/presentation/liu-ruofan>) · [Code](<https://github.com/code-philia/PhishLLM>) |
 | **PhishDecloaker** | PhishDecloaker: Detecting CAPTCHA-cloaked Phishing Websites via Hybrid Vision-based Interactive Models | 2024 | [Paper](<https://www.usenix.org/conference/usenixsecurity24/presentation/teoh>) |
-| **Client-side resources** | Phishing Vs. Legit: Comparative Analysis of Client-Side Resources of Phishing and Target Brand Websites | The Web Conference · 2024 | [Paper](<https://doi.org/10.1145/3589334.3645535>) |
+| **Client-side resources** | Phishing Vs. Legit: Comparative Analysis of Client-Side Resources of Phishing and Target Brand Websites | The Web Conference (WWW) · 2024 | [Paper](<https://doi.org/10.1145/3589334.3645535>) |
 | **Local and global similarity** | Phishing webpage detection based on global and local visual similarity | Expert Systems with Applications · 2024 | [Paper](<https://doi.org/10.1016/j.eswa.2024.124120>) |
 | **PhishIntel** | PhishIntel: Toward Practical Deployment of Reference-based Phishing Detection | 2024 | [Paper](<https://doi.org/10.48550/arxiv.2412.09057>) |
 | **Logo-2K+** | Wangjing1551/Logo-2k-plus-Dataset | 2024 | [Dataset](<https://github.com/Wangjing1551/Logo-2k-plus-Dataset>) |
@@ -256,7 +256,7 @@ Follow the message from delivery to the requested action. Look for evidence from
 | Method or focus | Paper or resource | Publication | Links |
 | --- | --- | --- | --- |
 | **Classifier comparison** | A comparison of machine learning techniques for phishing detection | Proceedings of the anti-phishing working groups 2nd annual eCrime researchers summit · 2007 | [Paper](<https://doi.org/10.1145/1299015.1299021>) |
-| **Email classification** | Learning to detect phishing emails | WWW · 2007 | [Paper](<https://doi.org/10.1145/1242572.1242660>) |
+| **Email classification** | Learning to detect phishing emails | The Web Conference (WWW) · 2007 | [Paper](<https://doi.org/10.1145/1242572.1242660>) |
 | **LogoSENSE** | LogoSENSE: A companion HOG based logo detection scheme for phishing web page and E-mail brand recognition | Computers &amp; Security · 2020 | [Paper](<https://doi.org/10.1016/j.cose.2020.101855>) |
 | **PhishBench 2.0** | PhishBench 2.0: A Versatile and Extendable Benchmarking Framework for Phishing | ACM CCS · 2020 | [Paper](<https://doi.org/10.1145/3372297.3420017>) |
 | **Persuasion cues** | Phishing Email Detection Using Persuasion Cues | IEEE TDSC · 2022 | [Paper](<https://doi.org/10.1109/tdsc.2021.3118931>) |
@@ -318,7 +318,7 @@ Compare the assumed attacker capabilities, the evidence evaluated and whether a 
 | Method or focus | Paper or resource | Publication | Links |
 | --- | --- | --- | --- |
 | **User study** | Why phishing works | ACM CHI · 2006 | [Paper](<https://doi.org/10.1145/1124772.1124861>) |
-| **Classifier evaluation** | Cracking Classifiers for Evasion: A Case Study on the Google's Phishing Pages Filter | Proceedings of the 25th International Conference on World Wide Web · 2016 | [Paper](<https://doi.org/10.1145/2872427.2883060>) |
+| **Classifier evaluation** | Cracking Classifiers for Evasion: A Case Study on the Google's Phishing Pages Filter | The Web Conference (WWW) · 2016 | [Paper](<https://doi.org/10.1145/2872427.2883060>) |
 | **DeltaPhish** | DeltaPhish: Detecting Phishing Webpages in Compromised Websites | Computer Security – ESORICS 2017 · 2017 | [Paper](<https://doi.org/10.1007/978-3-319-66402-6_22>) |
 | **Attack taxonomy** | A survey of phishing attacks: Their types, vectors and technical approaches | Expert Systems with Applications · 2018 | [Paper](<https://doi.org/10.1016/j.eswa.2018.03.050>) |
 | **PhishFarm** | PhishFarm: A Scalable Framework for Measuring the Effectiveness of Evasion Techniques against Browser Phishing Blacklists | 2019 IEEE Symposium on Security and Privacy (SP) · 2019 | [Paper](<https://doi.org/10.1109/sp.2019.00049>) |
@@ -338,15 +338,15 @@ Compare the assumed attacker capabilities, the evidence evaluated and whether a 
 | **Detector robustness** | Mitigating Adversarial Gray-Box Attacks Against Phishing Detectors | IEEE TDSC · 2023 | [Paper](<https://doi.org/10.1109/tdsc.2022.3210029>) |
 | **HTML robustness** | Raze to the Ground: Query-Efficient Adversarial HTML Attacks on Machine-Learning Phishing Webpage Detectors | Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security · 2023 | [Paper](<https://doi.org/10.1145/3605764.3623920>) |
 | **Spear phishing** | Spear Phishing With Large Language Models | 2023 | [Paper](<https://doi.org/10.48550/arxiv.2305.06972>) |
-| **User perception** | "Are Adversarial Phishing Webpages a Threat in Reality?" Understanding the Users' Perception of Adversarial Webpages | Proceedings of the ACM Web Conference 2024 · 2024 | [Paper](<https://doi.org/10.1145/3589334.3645502>) |
+| **User perception** | "Are Adversarial Phishing Webpages a Threat in Reality?" Understanding the Users' Perception of Adversarial Webpages | The Web Conference (WWW) · 2024 | [Paper](<https://doi.org/10.1145/3589334.3645502>) |
 | **Logo detector robustness** | Attacking Logo-Based Phishing Website Detectors with Adversarial Perturbations | Computer Security – ESORICS 2023 · 2024 | [Paper](<https://doi.org/10.1007/978-3-031-51479-1_9>) |
 | **Phishing kit measurement** | Beneath the Phishing Scripts: A Script-Level Analysis of Phishing Kits and Their Impact on Real-World Phishing Websites | Proceedings of the 19th ACM Asia Conference on Computer and Communications Security · 2024 | [Paper](<https://doi.org/10.1145/3634737.3657013>) |
 | **LLM email study** | Devising and Detecting Phishing Emails Using Large Language Models | IEEE Access · 2024 | [Paper](<https://doi.org/10.1109/access.2024.3375882>) |
 | **Ethereum measurement** | Fishing for Fraudsters: Uncovering Ethereum Phishing Gangs With Blockchain Data | IEEE Transactions on Information Forensics and Security · 2024 | [Paper](<https://doi.org/10.1109/tifs.2024.3359000>) |
 | **Visual detector robustness** | It Doesn’t Look Like Anything to Me: Using Diffusion Model to Subvert Visual Phishing Detectors | USENIX2024 · 2024 | [Title search](<https://scholar.google.com/scholar?q=It%20Doesn%E2%80%99t%20Look%20Like%20Anything%20to%20Me%3A%20Using%20Diffusion%20Model%20to%20Subvert%20Visual%20Phishing%20Detectors>) |
 | **PhishDecloaker** | PhishDecloaker: Detecting CAPTCHA-cloaked Phishing Websites via Hybrid Vision-based Interactive Models | 2024 | [Paper](<https://www.usenix.org/conference/usenixsecurity24/presentation/teoh>) |
-| **Client-side resources** | Phishing Vs. Legit: Comparative Analysis of Client-Side Resources of Phishing and Target Brand Websites | The Web Conference · 2024 | [Paper](<https://doi.org/10.1145/3589334.3645535>) |
-| **PhishinWebView** | PhishinWebView: Analysis of Anti-Phishing Entities in Mobile Apps with WebView Targeted Phishing | The Web Conference · 2024 | [Paper](<https://doi.org/10.1145/3589334.3645708>) |
+| **Client-side resources** | Phishing Vs. Legit: Comparative Analysis of Client-Side Resources of Phishing and Target Brand Websites | The Web Conference (WWW) · 2024 | [Paper](<https://doi.org/10.1145/3589334.3645535>) |
+| **PhishinWebView** | PhishinWebView: Analysis of Anti-Phishing Entities in Mobile Apps with WebView Targeted Phishing | The Web Conference (WWW) · 2024 | [Paper](<https://doi.org/10.1145/3589334.3645708>) |
 | **Visual detector evaluation** | Evaluating the Effectiveness and Robustness of Visual Similarity-based Phishing Detection Models | 2025 | [Title search](<https://scholar.google.com/scholar?q=Evaluating%20the%20Effectiveness%20and%20Robustness%20of%20Visual%20Similarity-based%20Phishing%20Detection%20Models>) |
 | **DNS measurement** | Exposing the Roots of DNS Abuse: A Data-Driven Analysis of Key Factors Behind Phishing Domain Registrations | Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security · 2025 | [Paper](<https://doi.org/10.1145/3719027.3744869>) |
 | **Robustness comparison** | From ML to LLM: Evaluating the Robustness of Phishing Web Page Detection Models against Adversarial Attacks | Digital Threats: Research and Practice · 2025 | [Paper](<https://doi.org/10.1145/3737295>) |
@@ -379,7 +379,7 @@ Ask who makes the final decision and how the study measures comprehension, behav
 | **Human and LLM comparison** | Devising and Detecting Phishing: Large Language Models vs. Smaller Human Models | 2023 | [Paper](<http://arxiv.org/abs/2308.12287>) |
 | **Awareness training** | Generating Personalized Phishing Emails for Social Engineering Training Based on Neural Language Models | Advances on Broad-Band Wireless Computing, Communication and Applications · 2023 | [Paper](<https://doi.org/10.1007/978-3-031-20029-8_26>) |
 | **User study review** | Sixteen Years of Phishing User Studies: What Have We Learned? | IEEE TDSC · 2023 | [Paper](<https://doi.org/10.1109/tdsc.2022.3151103>) |
-| **User perception** | "Are Adversarial Phishing Webpages a Threat in Reality?" Understanding the Users' Perception of Adversarial Webpages | Proceedings of the ACM Web Conference 2024 · 2024 | [Paper](<https://doi.org/10.1145/3589334.3645502>) |
+| **User perception** | "Are Adversarial Phishing Webpages a Threat in Reality?" Understanding the Users' Perception of Adversarial Webpages | The Web Conference (WWW) · 2024 | [Paper](<https://doi.org/10.1145/3589334.3645502>) |
 | **LLM email study** | Devising and Detecting Phishing Emails Using Large Language Models | IEEE Access · 2024 | [Paper](<https://doi.org/10.1109/access.2024.3375882>) |
 | **Evidence-based alerts** | Real-Time, Evidence-Based Alerts for Protection from Phishing Attacks | IEEE TDSC · 2024 | [Paper](<https://doi.org/10.1109/tdsc.2024.3425908>) |
 | **Robustness comparison** | From ML to LLM: Evaluating the Robustness of Phishing Web Page Detection Models against Adversarial Attacks | Digital Threats: Research and Practice · 2025 | [Paper](<https://doi.org/10.1145/3737295>) |
@@ -445,7 +445,7 @@ Check how examples were collected, labelled and split. A phishing feed records o
 | **APWG trends report** | Phishing Activity Trends Report: 1st Quarter 2026 | 2026 | [Report](<https://apwg.org/trendreports>) |
 | **State of the Phish** | 2023 State of the Phish | — | [Title search](<https://scholar.google.com/scholar?q=2023%20State%20of%20the%20Phish>) |
 | **Blocklist measurement** | An Empirical Analysis of Phishing Blacklists | — | [Title search](<https://scholar.google.com/scholar?q=An%20Empirical%20Analysis%20of%20Phishing%20Blacklists>) |
-| **APWG** | APWG | — | [Website](<https://apwg.org/trendreports?utm_source=chatgpt.com>) |
+| **APWG** | APWG | — | [Website](<https://apwg.org/trendreports>) |
 | **OpenPhish** | OpenPhish - Phishing Intelligence | — | [Website](<https://www.openphish.com/>) |
 | **Ethereum evaluation** | Phishing in Wonderland: Evaluating Learning-Based Ethereum Phishing Transaction Detection and Pitfalls | NDSS | [Paper](<https://www.ndss-symposium.org/ndss-paper/phishing-in-wonderland-evaluating-learning-based-ethereum-phishing-transaction-detection-and-pitfalls/>) |
 | **PhishStorm dataset** | PhishStorm - phishing / legitimate URL dataset | Aalto University's research portal | [Dataset](<https://research.aalto.fi/en/datasets/phishstorm-phishing-legitimate-url-dataset>) |
