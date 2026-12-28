@@ -1,5 +1,7 @@
 # 🎣 Phishing attacks and detection
 
+**[Browse the website](https://swei8272.github.io/Existing-Works-on-Phishing-Attack-Detection/)**
+
 Explore 178 papers, datasets and research resources on phishing. Browse by detection method, study how phishing affects people, or follow a guided reading path.
 
 [Detection methods](#detection-methods) · [Attacks and human factors](#attacks-and-people) · [Surveys and resources](#surveys-and-resources) · [Reading paths](#suggested-reading-paths) · [Download searchable guide](<https://github.com/swei8272/Existing-Works-on-Phishing-Attack-Detection/raw/refs/heads/main/index.html>)
